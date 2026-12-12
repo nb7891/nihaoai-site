@@ -3,241 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>妳好AI — 像朋友一样聊天</title>
-<meta name="description" content="妳好AI，一个 Material 3 风格的 AI 聊天应用。原生聊天、局域网网关、双模型、后台保活与云更新。">
-<link rel="stylesheet" href="style.css">
+<meta http-equiv="refresh" content="0;url=https://aef86bc94da9d9c5a.app.workbuddy.host/?sharecode=ATUT3EDPZ4">
+<title>妳好AI · 正在跳转</title>
+<style>
+  html,body{margin:0;height:100%;background:#f4f6f4;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;display:flex;align-items:center;justify-content:center;color:#3e966e;text-align:center;}
+  .box{padding:32px;}
+  .logo{width:64px;height:64px;line-height:64px;border-radius:18px;background:#3e966e;color:#fff;font-size:32px;margin:0 auto 18px;}
+  h1{font-size:20px;margin:0 0 8px;color:#1f2d24;}
+  p{font-size:14px;color:#6b7a70;margin:0 0 20px;}
+  a{display:inline-block;padding:12px 24px;background:#3e966e;color:#fff;text-decoration:none;border-radius:24px;font-size:14px;}
+</style>
 </head>
 <body>
-
-<!-- 导航 -->
-<header class="nav" id="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="#top"><span class="brand-logo">妳</span><span>妳好AI</span></a>
-    <nav class="nav-links">
-      <a href="#features">功能</a>
-      <a href="#gateway">网关</a>
-      <a href="#models">模型</a>
-      <a href="#download">下载</a>
-      <a href="#guestbook">留言</a>
-    </nav>
-    <a class="btn btn-primary nav-cta" href="#download">下载 APK</a>
-  </div>
-</header>
-
-<!-- Hero -->
-<section class="hero" id="top">
-  <div class="hero-bg"></div>
-  <div class="wrap hero-inner">
-    <div class="hero-copy">
-      <span class="badge">v1.2 现已发布 · 原生 Material 3</span>
-      <h1>像朋友一样<br><span class="grad">聊天的 AI</span></h1>
-      <p class="lead">原生聊天、局域网网关、双模型切换、后台保活与云更新。<br>不只是一个助手，更像一个随时在线的朋友。</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" href="#download">⬇ 下载 APK</a>
-        <a class="btn btn-ghost btn-lg" href="#features">了解功能 →</a>
-      </div>
-      <div class="hero-stats">
-        <div><strong>4</strong><span>核心模块</span></div>
-        <div><strong>2</strong><span>可选模型</span></div>
-        <div><strong>100%</strong><span>开源托管</span></div>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <div class="phone">
-        <div class="phone-notch"></div>
-        <div class="phone-screen">
-          <div class="phone-top">妳好AI</div>
-          <div class="phone-chat">
-            <div class="bubble in">在呢，怎么了？</div>
-            <div class="bubble out">你是 AI 吗？</div>
-            <div class="bubble in">你才 AI。咋了，我说话像机器人？</div>
-            <div class="typing"><i></i><i></i><i></i></div>
-          </div>
-          <div class="phone-input">说点什么…</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 功能 -->
-<section class="section" id="features">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">功能一览</span>
-      <h2>为聊天而生，为自由而设计</h2>
-      <p>四个模块各司其职，彼此隔离又相互配合。</p>
-    </div>
-    <div class="grid-4">
-      <div class="feature-card">
-        <div class="ficon">💬</div>
-        <h3>原生聊天</h3>
-        <p>独立运行的聊天模块，不依赖网关。打开即用，对话本地保存，随时随地接着聊。</p>
-      </div>
-      <div class="feature-card">
-        <div class="ficon">🌐</div>
-        <h3>局域网网关</h3>
-        <p>输入端口即可开启，兼容 OpenAI 接口。第三方 Agent 直接调用，API Key 校验可选。</p>
-      </div>
-      <div class="feature-card">
-        <div class="ficon">🧠</div>
-        <h3>双模型切换</h3>
-        <p>原生 DeepSeek 与专属人设 h1.2 自由勾选，勾选结果实时同步到网关模型列表。</p>
-      </div>
-      <div class="feature-card">
-        <div class="ficon">👤</div>
-        <h3>个人中心</h3>
-        <p>自定义昵称与头像、检查更新、高级设置，一切尽在掌握。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 网关详解 -->
-<section class="section alt" id="gateway">
-  <div class="wrap gw-wrap">
-    <div class="gw-copy">
-      <span class="kicker">OPENAI 兼容网关</span>
-      <h2>一个端口，<br>把 AI 带进你的局域网</h2>
-      <p>开启网关后，同一 WiFi 下的任何设备都能调用。支持流式输出、可选密钥校验，网关与原生聊天完全隔离。</p>
-      <ul class="check-list">
-        <li>监听 <code>0.0.0.0:端口</code>，本机与局域网均可访问</li>
-        <li>标准 <code>/v1/chat/completions</code> 与 <code>/v1/models</code> 接口</li>
-        <li>前台服务 + 常驻通知 + 悬浮保活绿点</li>
-        <li>电池白名单与开机自启，长时间稳定运行</li>
-      </ul>
-    </div>
-    <div class="code-card">
-      <div class="code-head"><span></span><span></span><span></span><em>请求示例</em></div>
-      <pre><code><span class="c-key">curl</span> http://192.168.1.10:8080/v1/chat/completions \
-  -H <span class="c-str">"Content-Type: application/json"</span> \
-  -H <span class="c-str">"Authorization: Bearer nihao2026"</span> \
-  -d <span class="c-str">'{
-    "model": "nihao-h1.2",
-    "messages": [{"role":"user","content":"你好"}]
-  }'</span></code></pre>
-    </div>
-  </div>
-</section>
-
-<!-- 模型 -->
-<section class="section" id="models">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">双模型</span>
-      <h2>两种性格，随你切换</h2>
-      <p>勾选决定网关可见的模型，一个或两个都行。</p>
-    </div>
-    <div class="model-grid">
-      <div class="model-card">
-        <div class="model-badge ds">DeepSeek</div>
-        <h3>原生 DeepSeek</h3>
-        <p>没有任何内置提示词，纯粹的模型原生响应。你发什么，它就怎么回，完全由你掌控对话方向。</p>
-        <ul>
-          <li>无系统提示词注入</li>
-          <li>适合脚本调用与开发者</li>
-          <li>响应直接、可预测</li>
-        </ul>
-      </div>
-      <div class="model-card featured">
-        <span class="ribbon">默认推荐</span>
-        <div class="model-badge nh">妳</div>
-        <h3>妳好AI-h1.2</h3>
-        <p>内置专属人设提示词，以自然、真实的方式陪你聊天。像朋友，而不是冷冰冰的助手。</p>
-        <ul>
-          <li>人设提示词加密内置，不可查看</li>
-          <li>短句口语化，像微信聊天</li>
-          <li>有情绪、有立场、会吐槽</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 安全亮点 -->
-<section class="section alt">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">安全与设计</span>
-      <h2>细节里藏着用心</h2>
-    </div>
-    <div class="grid-3">
-      <div class="mini-card"><div class="mi">🔒</div><h4>敏感信息加密</h4><p>API Key 与人设提示词分片加密存储，运行时还原，反编译看不到明文。</p></div>
-      <div class="mini-card"><div class="mi">🎨</div><h4>Material 3</h4><p>采用官方 Material Components 原生组件，遵循 Material You 设计语言，动态质感与原生交互。</p></div>
-      <div class="mini-card"><div class="mi">☁️</div><h4>云更新</h4><p>启动即检查新版本，支持强制更新，弹窗不可跳过，始终跟上最新功能。</p></div>
-      <div class="mini-card"><div class="mi">📴</div><h4>离线可用</h4><p>原生聊天与网关互不依赖，不开网关也能正常使用全部聊天功能。</p></div>
-      <div class="mini-card"><div class="mi">🔋</div><h4>稳定保活</h4><p>前台服务、常驻通知、悬浮绿点与电池白名单，多管齐下防止被杀。</p></div>
-      <div class="mini-card"><div class="mi">📱</div><h4>多密度图标</h4><p>代码生成的应用图标，适配各种屏幕密度，安装即显独特外观。</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 下载 -->
-<section class="section" id="download">
-  <div class="wrap">
-    <div class="download-card">
-      <div class="dl-left">
-        <span class="kicker">立即下载</span>
-        <h2>妳好AI v1.2 · 原生版</h2>
-        <p>Android 5.0 及以上 · 约 4.4 MB · 原生 Material 3 · V1 + V2 + V3 完整签名</p>
-        <div class="dl-buttons">
-          <a class="btn btn-primary btn-lg" href="https://raw.githubusercontent.com/nb7891/nihaoai-update/main/nihaoai-v1.2.apk" download="妳好AI-v1.2.apk">⬇ 下载安装包 v1.2</a>
-          <a class="btn btn-ghost btn-lg" href="https://github.com/nb7891/nihaoai-update">查看更新仓库</a>
-        </div>
-        <p class="dl-note">v1.2 修复了聊天发送消息时的 JSON 解析错误，对话恢复正常。带版本号的文件名可绕过旧缓存；首次安装需允许「安装未知来源应用」。</p>
-      </div>
-      <div class="dl-right">
-        <div class="version-pill">最新版本 <strong>1.2</strong></div>
-        <div class="changelog">
-          <h4>更新日志</h4>
-          <div class="log-item"><span class="dot"></span><div><strong>v1.2</strong><p>修复聊天 JSON 解析错误：发消息不再报「JSONArray cannot be converted to JSONObject」，错误文本不再污染对话上下文。</p></div></div>
-          <div class="log-item"><span class="dot"></span><div><strong>v1.1</strong><p>原生 Material 3 组件重写全部界面，告别网页套壳；修复安装签名兼容性；保留全部功能。</p></div></div>
-          <div class="log-item"><span class="dot"></span><div><strong>v1.0</strong><p>首个正式版本：聊天 / 网关 / 模型 / 我的四大模块，云更新与后台保活。</p></div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 留言板 -->
-<section class="section alt" id="guestbook">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">留言板</span>
-      <h2>说点什么吧</h2>
-      <p>你的想法、建议或吐槽，都会显示在这里。</p>
-    </div>
-    <div class="gb-wrap">
-      <form class="gb-form" id="gbForm">
-        <div class="gb-row">
-          <input type="text" id="gbName" maxlength="20" placeholder="你的昵称（选填）" autocomplete="off">
-          <input type="text" id="gbText" maxlength="200" placeholder="写下你的留言…" autocomplete="off">
-        </div>
-        <div class="gb-foot">
-          <span id="gbHint">最多 200 字 · 请勿发布违规内容</span>
-          <button type="submit" class="btn btn-primary">发表留言</button>
-        </div>
-      </form>
-      <div class="gb-list" id="gbList">
-        <div class="gb-loading">加载留言中…</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 页脚 -->
-<footer class="footer">
-  <div class="wrap">
-    <div class="foot-brand"><span class="brand-logo">妳</span> 妳好AI</div>
-    <p>一个陪你聊天的朋友。AI 生成内容仅供参考，请遵守当地法律法规。</p>
-    <div class="foot-links">
-      <a href="https://github.com/nb7891/nihaoai-update">更新仓库</a>
-      <a href="https://github.com/nb7891/nihaoai-site">官网源码</a>
-      <a href="#top">回到顶部 ↑</a>
-    </div>
-  </div>
-</footer>
-
-<script src="app.js"></script>
+<div class="box">
+  <div class="logo">妳</div>
+  <h1>妳好AI</h1>
+  <p>官网已迁移，正在为你跳转到新地址…</p>
+  <a href="https://aef86bc94da9d9c5a.app.workbuddy.host/?sharecode=ATUT3EDPZ4">如果没有自动跳转，点这里</a>
+</div>
+<script>
+  location.replace('https://aef86bc94da9d9c5a.app.workbuddy.host/?sharecode=ATUT3EDPZ4');
+</script>
 </body>
 </html>
